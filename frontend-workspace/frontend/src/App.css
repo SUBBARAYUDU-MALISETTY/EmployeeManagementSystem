@@ -1,0 +1,27 @@
+.footer{
+    position: absolute;
+    width: 100%;
+    background-color: #ecf0f1;
+    height: 35px;
+    line-height: 40px;
+    text-align: center;
+    bottom: 0;
+}
+.bg-color
+{
+    height: 100vh;
+    background-image: url("https://png.pngtree.com/background/20250501/original/pngtree-blurred-background-of-a-modern-office-interior-with-glass-windows-and-picture-image_15762832.jpg?utm_source=chatgpt.com");
+    background-size: cover;
+}
+.employee-image{
+    height: 100vh;
+    background-image: url("https://images.presentationgo.com/2025/07/modern-office-blurred-background.jpg?utm_source=chatgpt.com ");
+    background-size: cover;
+}
+
+.update-image
+{
+    height: 100vh;
+    background-image: url("https://en.pimg.jp/107/006/136/1/107006136.jpg?utm_source=chatgpt.com");
+    background-size: cover;
+}
